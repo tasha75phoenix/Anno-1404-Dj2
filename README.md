@@ -209,4 +209,4 @@ This repository serves as the official landing page for Dawn of Discovery. The s
 **Get the most recent version of Dawn of Discovery today!**
 
 ---
-**Last updated:** 2026-12-01 07:24:51 UTC
+**Last updated:** 2026-12-02 05:08:44 UTC
